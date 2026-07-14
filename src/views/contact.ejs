@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Globomantics - Contact</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <%- include('partials-nav') %>
+  <main class="container">
+    <h1>Contact Us</h1>
+    <p><strong>Warning:</strong> this form is intentionally insecure for demonstration purposes (SQL injection + stored XSS).</p>
+
+    <% if (submitted) { %>
+      <!-- VULNERABILITY: unescaped output, intentional stored XSS demo -->
+      <p class="success">Thanks, <%- name %>! Your message has been received.</p>
+    <% } %>
+
+    <form method="POST" action="/contact">
+      <label>Name<br><input type="text" name="name" required></label><br><br>
+      <label>Email<br><input type="email" name="email" required></label><br><br>
+      <label>Message<br><textarea name="message" required></textarea></label><br><br>
+      <button type="submit">Send</button>
+    </form>
+  </main>
+</body>
+</html>

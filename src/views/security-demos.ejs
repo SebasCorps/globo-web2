@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Globomantics - Security Demos</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <%- include('partials-nav') %>
+  <main class="container">
+    <h1>Security Demo Endpoints</h1>
+    <p>These endpoints demonstrate common vulnerability classes for CodeQL / GHAS training. Do not deploy to production.</p>
+    <ul>
+      <li><code>POST /contact</code> &mdash; SQL Injection (CWE-89) + Stored XSS (CWE-79)</li>
+      <li><code>POST /admin/login</code> &mdash; Hardcoded credentials (CWE-798)</li>
+    </ul>
+  </main>
+</body>
+</html>

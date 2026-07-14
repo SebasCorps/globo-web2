@@ -1,0 +1,6 @@
+- description: Globomantics custom JavaScript security suite
+- queries: .
+- include:
+    kind:
+      - problem
+      - path-problem

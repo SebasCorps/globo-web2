@@ -1,0 +1,22 @@
+{
+  "name": "globomantics-code-review-assistant",
+  "version": "1.0.0",
+  "description": "Globomantics Code Review Assistant - a deliberately vulnerable Node.js app for GitHub Advanced Security training",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ejs": "^3.1.10",
+    "sqlite3": "^5.1.7",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4",
+    "eslint": "^8.57.0"
+  },
+  "license": "MIT"
+}
