@@ -5,6 +5,10 @@ npm-debug.log*
 # SQLite runtime database
 data.db
 
+# Local CodeQL database + ad-hoc SARIF output (CI regenerates these)
+globo-web2-db/
+*.sarif
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

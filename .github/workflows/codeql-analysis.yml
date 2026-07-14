@@ -25,7 +25,7 @@ jobs:
         uses: github/codeql-action/init@v3
         with:
           languages: javascript
-          queries: ./ql/javascript
+          queries: ./ql/javascript/security-suite.qls
 
       - name: Perform CodeQL Analysis
         uses: github/codeql-action/analyze@v3
